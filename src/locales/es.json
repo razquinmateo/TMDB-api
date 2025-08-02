@@ -1,0 +1,20 @@
+{
+  "searchPlaceholder": "Buscar películas...",
+  "clearFilters": "Limpiar filtros",
+  "loading": "Cargando más películas...",
+  "noResults": "No hay más resultados",
+  "director": "Director",
+  "mainActors": "Actores principales",
+  "allGenres": "Todos los géneros",
+  "genres": "Géneros",
+  "duration": "Duración",
+  "status": "Estado",
+  "releaseDate": "Fecha de estreno",
+  "score": "Puntaje",
+  "backHome": "Volver al inicio",
+  "synopsis": "Sinopsis",
+  "noDescription": "Sin descripción disponible.",
+  "as": "como",
+  "minutes": "minutos",
+  "unknown": "Desconocido"
+}

@@ -1,0 +1,20 @@
+{
+  "searchPlaceholder": "Search movies...",
+  "clearFilters": "Clear filters",
+  "loading": "Loading more movies...",
+  "noResults": "No more results",
+  "director": "Director",
+  "mainActors": "Main actors",
+  "allGenres": "All genres",
+  "genres": "Genres",
+  "duration": "Duration",
+  "status": "Status",
+  "releaseDate": "Release date",
+  "score": "Score",
+  "backHome": "Back to home",
+  "synopsis": "Synopsis",
+  "noDescription": "No description available.",
+  "as": "as",
+  "minutes": "minutes",
+  "unknown": "Unknown"
+}
