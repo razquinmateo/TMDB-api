@@ -23,7 +23,6 @@ function App() {
   return (
     <Router>
       <div className="bg-gray-100 dark:bg-gray-900 min-h-screen relative">
-        {/* Aquí el dropdown arriba a la derecha con posición absoluta */}
         <LanguageDropdown language={language} onChange={handleLanguageChange} />
 
         <Header />
